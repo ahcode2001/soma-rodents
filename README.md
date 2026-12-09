@@ -1,20 +1,62 @@
-# Soma Rodents Official Website 🐾
+# Soma Rodents Website
 
-Welcome to the official repository for **Soma Rodents**, a professional web platform and landing page designed to showcase local pet care services, species profiles, and customer engagement.
+Official static website for **Soma Rodents** (Klang, Selangor), showcasing live and frozen reptile feeder rodents, size charts, price lists, delivery options, and ordering policies.
 
-## 🌐 Live View
-Explore the live production deployment here:  
-👉 **[https://soma-rodents.vercel.app/](https://sites.google.com/view/soma-rodents)**
+## Project Structure
 
----
+```text
+SOMA/
+├── assets/                          # Logos, favicons, and product/banner images
+├── css/                             # Global and page-specific stylesheets
+│   ├── global.css                   # Shared layout, sidebar navigation, hero banner, and footer styles
+│   ├── about-us.css
+│   ├── contact-us.css
+│   └── terms-conditions.css
+├── js/                              # Client-side scripts
+├── index.html                       # Home page
+├── mice.html                        # Mice feeder catalog
+├── rat.html                         # Rat feeder catalog
+├── african-soft-fur.html            # African Soft Fur (ASF) feeder catalog
+├── rodents-size-chart.html          # Feeder size & weight reference chart
+├── price-list.html                  # Current pricing table
+├── customer-purchased-history.html  # Customer order history showcase
+├── terms-conditions.html            # Order, deposit, payment, and delivery terms
+├── contact-us.html                  # Delivery options, location links, and WhatsApp/social contacts
+└── about-us.html                    # Brand overview and quality standards
 
-## ✨ What Does This App Do?
-* **Business Landing Page:** Serves as the digital storefront and web presence for Soma Rodents.
-* **Species & Service Showcase:** Displays specialized pet care info, offerings, and resources for enthusiasts.
-* **Responsive UI:** Fully optimized for both mobile devices and desktop screens to ensure a seamless visitor experience.
+```
 
----
+Features
+Responsive Sidebar Navigation: Fixed desktop sidebar with collapsible Rodents submenu and mobile slide-out drawer.
 
-## 🛠️ Tech Stack
-* **Frontend:** HTML5, CSS3, JavaScript
-* **Hosting:** GitHub Pages
+Product & Reference Pages: Dedicated pages for Mice, Rats, African Soft Fur rodents, size charts, and price lists.
+
+Direct Ordering & Navigation: Integrated links for WhatsApp (somarodents.wasap.my), Telegram, Facebook, Instagram, Waze, and Google Maps.
+
+Zero Build Dependencies: Built with semantic HTML5, modular CSS (@import url('global.css')), and vanilla JavaScript.
+
+Local Development
+Clone the repository:
+
+Bash
+git clone [https://github.com/ahcode2001/soma-rodents.git](https://github.com/ahcode2001/soma-rodents.git)
+cd soma-rodents
+Open index.html directly in a browser or launch with the Live Server extension in VS Code.
+
+Deployment
+GitHub Pages
+Push the repository to GitHub (main branch).
+
+Go to Settings > Pages.
+
+Under Source, choose Deploy from a branch, select main and / (root), then click Save.
+
+Updating Content
+Bash
+git add .
+git commit -m "Update site content"
+git push
+Contact & Location
+Location: 12, Lintang Sungai 5, Taman Teluk Pulai Indah, 41000 Klang, Selangor
+
+WhatsApp: +60 12-697 2145 (somarodents.wasap.my)
