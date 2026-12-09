@@ -1,0 +1,5 @@
+@import url('global.css');
+
+.hero-banner {
+  background-image: url('../images/rat-banner.webp');
+}

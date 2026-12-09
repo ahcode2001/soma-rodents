@@ -1,0 +1,53 @@
+@import url('global.css');
+
+.hero-banner {
+  background-image: url('https://sites.google.com/u/0/sitesv-images-rt/APXyLQeA0W8Cv0Dced6CgYdY_E_ZJAV6i4N4uzD3Xg2LoyHL_bC_U3cDgFiKINBErYy8rRjFG-DkKJ1JaqzBvsrpsLQqczNj3nRMFpoVFVS9iWdJe7c2vXkWYC3hoDpduvFanqMRRkfHVlonWSEJnPOoRpscjCXEMdnIEeyhtPLHsBIWmsY-82khGVdCuUvLOEk=w16383');
+}
+
+.chart-section {
+  padding: 56px 0 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.chart-group {
+  background-color: #161616;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 28px;
+  text-align: center;
+}
+
+.chart-group h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #f5c542;
+  margin-bottom: 16px;
+}
+
+.preorder-notice {
+  background-color: #222222;
+  border-left: 4px solid #f5c542;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+.preorder-notice h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: #f5c542;
+  margin-bottom: 4px;
+}
+
+.preorder-notice p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.chart-image img {
+  margin: 0 auto;
+  border-radius: 4px;
+}

@@ -1,0 +1,63 @@
+@import url('global.css');
+
+/* ===== Hero Banner (Matches About Us) ===== */
+.hero-banner {
+  background-color: #212121;
+  background-image: none;
+  min-height: 340px; /* Remove this line if global.css already sets .hero-banner height/padding */
+}
+
+.hero-overlay {
+  display: none;
+}
+
+/* ===== Terms & Conditions Body ===== */
+.terms-body {
+  background-color: #000000;
+  color: var(--text-light, #ffffff);
+  padding: 56px 0 72px;
+}
+
+.terms-section {
+  padding: 18px 0;
+}
+
+.terms-section h2 {
+  font-family: var(--font-display, 'Comic Sans MS', cursive, sans-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-light, #ffffff);
+  margin-bottom: 10px;
+}
+
+.terms-section p {
+  font-family: var(--font-body, 'Lato', Arial, sans-serif);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-light, #ffffff);
+  margin-top: 6px;
+}
+
+.square-list {
+  list-style-type: square;
+  margin-left: 22px;
+  margin-top: 8px;
+  font-family: var(--font-body, 'Lato', Arial, sans-serif);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-light, #ffffff);
+}
+
+.square-list li {
+  margin-bottom: 6px;
+  padding-left: 4px;
+}
+
+.sub-note {
+  margin-left: 36px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-light, #ffffff);
+}
