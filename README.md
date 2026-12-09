@@ -27,36 +27,30 @@ SOMA/
 ```
 
 Features
-Responsive Sidebar Navigation: Fixed desktop sidebar with collapsible Rodents submenu and mobile slide-out drawer.
-
-Product & Reference Pages: Dedicated pages for Mice, Rats, African Soft Fur rodents, size charts, and price lists.
-
-Direct Ordering & Navigation: Integrated links for WhatsApp (somarodents.wasap.my), Telegram, Facebook, Instagram, Waze, and Google Maps.
-
-Zero Build Dependencies: Built with semantic HTML5, modular CSS (@import url('global.css')), and vanilla JavaScript.
+- Responsive Sidebar Navigation: Fixed desktop sidebar with collapsible Rodents submenu and mobile slide-out drawer.
+- Product & Reference Pages: Dedicated pages for Mice, Rats, African Soft Fur rodents, size charts, and price lists.
+- Direct Ordering & Navigation: Integrated links for WhatsApp (somarodents.wasap.my), Telegram, Facebook, Instagram, Waze, and Google Maps.
+- Zero Build Dependencies: Built with semantic HTML5, modular CSS (@import url('global.css')), and vanilla JavaScript.
 
 Local Development
-Clone the repository:
+1. Clone the repository:
 
-Bash
 git clone [https://github.com/ahcode2001/soma-rodents.git](https://github.com/ahcode2001/soma-rodents.git)
 cd soma-rodents
-Open index.html directly in a browser or launch with the Live Server extension in VS Code.
+1. Open index.html directly in a browser or launch with the Live Server extension in VS Code.
 
 Deployment
 GitHub Pages
-Push the repository to GitHub (main branch).
-
-Go to Settings > Pages.
-
-Under Source, choose Deploy from a branch, select main and / (root), then click Save.
+1. Push the repository to GitHub (main branch).
+2. Go to Settings > Pages.
+3. Under Source, choose Deploy from a branch, select main and / (root), then click Save.
 
 Updating Content
 Bash
 git add .
 git commit -m "Update site content"
 git push
-Contact & Location
-Location: 12, Lintang Sungai 5, Taman Teluk Pulai Indah, 41000 Klang, Selangor
 
-WhatsApp: +60 12-697 2145 (somarodents.wasap.my)
+Contact & Location
+- Location: 12, Lintang Sungai 5, Taman Teluk Pulai Indah, 41000 Klang, Selangor
+- WhatsApp: +60 12-697 2145 (somarodents.wasap.my)
